@@ -1,0 +1,19 @@
+# legaltech-approved-sms-python-sms-template-legaltech-python-
+
+> A Python example for approved legal-tech SMS templates, signatures, and matter deadlines.
+
+## What this repository proves
+
+User outcome: A focused approval decision and runnable SMS delivery path for matter workflows.
+Use case: legal-tech-sms
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiSms().send_batch`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_legal_sms.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
